@@ -5,7 +5,7 @@ import { CheckCircle, Users, User, Star, MessageCircle } from "lucide-react";
 
 const PricingSection = () => {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/your-number", "_blank");
+    window.open("https://wa.me/+917842245731", "_blank");
   };
 
   const batchFeatures = [
@@ -32,7 +32,7 @@ const PricingSection = () => {
     "Direct trainer WhatsApp access",
     "Flexible scheduling",
     "Bonus SQL Basics"
-  ];
+  ];  
 
   return (
     <section className="py-20 bg-gradient-to-br from-secondary/30 to-background">

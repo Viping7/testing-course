@@ -4,7 +4,7 @@ import heroImage from "@/assets/hero-testing.jpg";
 
 const HeroSection = () => {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/your-number", "_blank");
+    window.open("https://wa.me/+917842245731", "_blank");
   };
 
   return (

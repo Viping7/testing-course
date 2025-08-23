@@ -4,7 +4,7 @@ import { MessageCircle, Phone, Mail, Clock, MapPin } from "lucide-react";
 
 const ContactSection = () => {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/+918977357398", "_blank");
+    window.open("https://wa.me/+917842245731", "_blank");
   };
 
   const contactInfo = [
